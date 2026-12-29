@@ -38,7 +38,7 @@ Every footage library grows past the point where anyone can find anything in it.
 Needs Python 3.10+ and `ffmpeg` on your PATH.
 
 ```bash
-git clone https://github.com/clankclankclankclank/framegrep && cd framegrep
+git clone https://github.com/harumasa/framegrep && cd framegrep
 python3 -m venv .venv && source .venv/bin/activate
 pip install -e .
 framegrep index /path/to/videos
